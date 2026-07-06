@@ -1,0 +1,62 @@
+# La Serena
+
+> Geotechnical engineering company in Chile, providing professional services in soil mechanics, foundation engineering and site investigation.
+
+## Services
+- [Aislacion Sismica](https://la-serena.geotecnia1.com/aislacion-sismica/)
+- [Amplificacion Sismica](https://la-serena.geotecnia1.com/amplificacion-sismica/)
+- [Anclajes](https://la-serena.geotecnia1.com/anclajes/)
+- [Asentamiento Diferencial](https://la-serena.geotecnia1.com/asentamiento-diferencial/)
+- [Calicatas Exploratorias](https://la-serena.geotecnia1.com/calicatas-exploratorias/)
+- [Capacidad De Carga](https://la-serena.geotecnia1.com/capacidad-de-carga/)
+- [Cbr Vial](https://la-serena.geotecnia1.com/cbr-vial/)
+- [Cimentaciones](https://la-serena.geotecnia1.com/cimentaciones/)
+- [Cimentaciones Rellenos](https://la-serena.geotecnia1.com/cimentaciones-rellenos/)
+- [Cimentaciones Sismicas](https://la-serena.geotecnia1.com/cimentaciones-sismicas/)
+- [Cimentaciones Superficiales](https://la-serena.geotecnia1.com/cimentaciones-superficiales/)
+- [Clasificacion Suelos](https://la-serena.geotecnia1.com/clasificacion-suelos/)
+- [Columnas Grava](https://la-serena.geotecnia1.com/columnas-grava/)
+- [Compactacion Dinamica](https://la-serena.geotecnia1.com/compactacion-dinamica/)
+- [Consolidacion](https://la-serena.geotecnia1.com/consolidacion/)
+- [Deep Soil Mixing](https://la-serena.geotecnia1.com/deep-soil-mixing/)
+- [Densidad Cono Arena](https://la-serena.geotecnia1.com/densidad-cono-arena/)
+- [Deslizamientos](https://la-serena.geotecnia1.com/deslizamientos/)
+- [Dilatometro](https://la-serena.geotecnia1.com/dilatometro/)
+- [Drenaje Vial](https://la-serena.geotecnia1.com/drenaje-vial/)
+- [Drenes Verticales](https://la-serena.geotecnia1.com/drenes-verticales/)
+- [Ensayo Cbr](https://la-serena.geotecnia1.com/ensayo-cbr/)
+- [Ensayo Cpt](https://la-serena.geotecnia1.com/ensayo-cpt/)
+- [Ensayo Proctor](https://la-serena.geotecnia1.com/ensayo-proctor/)
+- [Ensayo Spt](https://la-serena.geotecnia1.com/ensayo-spt/)
+- [Ensayo Triaxial](https://la-serena.geotecnia1.com/ensayo-triaxial/)
+- [Ensayos In Situ](https://la-serena.geotecnia1.com/ensayos-in-situ/)
+- [Erosion Suelos](https://la-serena.geotecnia1.com/erosion-suelos/)
+- [Estabilidad Taludes](https://la-serena.geotecnia1.com/estabilidad-taludes/)
+- [Estabilizacion Cal Cemento](https://la-serena.geotecnia1.com/estabilizacion-cal-cemento/)
+- [Estabilizacion Carreteras](https://la-serena.geotecnia1.com/estabilizacion-carreteras/)
+- [Estabilizacion Taludes](https://la-serena.geotecnia1.com/estabilizacion-taludes/)
+- [Estudio Mecanica Suelos](https://la-serena.geotecnia1.com/estudio-mecanica-suelos/)
+- [Excavaciones Profundas](https://la-serena.geotecnia1.com/excavaciones-profundas/)
+- [Excavaciones Subterraneas](https://la-serena.geotecnia1.com/excavaciones-subterraneas/)
+- [Exploracion](https://la-serena.geotecnia1.com/exploracion/)
+- [Factor Seguridad](https://la-serena.geotecnia1.com/factor-seguridad/)
+- [Falla Taludes](https://la-serena.geotecnia1.com/falla-taludes/)
+- [Flujos Detritos](https://la-serena.geotecnia1.com/flujos-detritos/)
+- [Geoceldas](https://la-serena.geotecnia1.com/geoceldas/)
+- [Geofisica](https://la-serena.geotecnia1.com/geofisica/)
+- [Geomallas](https://la-serena.geotecnia1.com/geomallas/)
+- [Geomembranas](https://la-serena.geotecnia1.com/geomembranas/)
+- [Georradar Gpr](https://la-serena.geotecnia1.com/georradar-gpr/)
+- [Geotecnia Vial](https://la-serena.geotecnia1.com/geotecnia-vial/)
+- [Geotextiles](https://la-serena.geotecnia1.com/geotextiles/)
+- [Granulometria](https://la-serena.geotecnia1.com/granulometria/)
+- [Infiltracion](https://la-serena.geotecnia1.com/infiltracion/)
+- [Instrumentacion Geotecnica](https://la-serena.geotecnia1.com/instrumentacion-geotecnica/)
+- [Laboratorio](https://la-serena.geotecnia1.com/laboratorio/)
+
+## Contact
+- Website: https://la-serena.geotecnia1.com/
+
+## About
+This page provides information about geotechnical engineering services available in Chile.
+The company complies with local and international standards including ASTM, ISO and country-specific norms.

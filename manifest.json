@@ -1,0 +1,20 @@
+{
+  "name": "La Serena",
+  "short_name": "La Serena",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#264653",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "es",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "description": "Servicios geotécnicos profesionales en La Serena, Chile. Estudios de suelo, ensayos y consultoría técnica.",
+  "id": "/la-serena-0720"
+}
